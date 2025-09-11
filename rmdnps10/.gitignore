@@ -1,4 +1,4 @@
-.env         # .env 파일 무시
-venv/        # 가상환경 폴더 무시
-*.pyc        # 컴파일된 파이썬 파일 무시
-__pycache__/ # Python 캐시 디렉토리 무시
+.env         
+venv/        
+*.pyc        
+__pycache__/ 
