@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 # .env 파일 로드
 
-load_dotenv(dotenv_path="C:/Users/yunji/Desktop/my_project/3-set_up_practice/.env")
+load_dotenv()
 
 # 환경 변수 불러오기
 
